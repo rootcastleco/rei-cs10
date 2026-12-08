@@ -1,0 +1,10 @@
+Ref,Value,Package,Part or requirement,Status
+U1,INA240A1D,SOIC-8,TI INA240A1DR,selected
+RSH1,5mOhm 1W 0.5%,WSK2512,Vishay WSK25125L000DEA,thermal qualification pending
+F1,10A,ATO blade direct-solder,DC voltage rating >=36V and interrupt rating per system,provisional
+J1,Bus input,5.08mm 2-pin,Phoenix MKDS-3-2-5.08 or verified equivalent,check 10A thermal rating
+J2,Load output,5.08mm 2-pin,Phoenix MKDS-3-2-5.08 or verified equivalent,check 10A thermal rating
+J3,3V3 GND ADC,2.54mm 1x3,standard header,selected form factor
+R2,1k 1%,0805,generic,selected form factor
+C1,100n X7R 16V,0805,generic,selected form factor
+C2,100n X7R 16V,0805,generic,selected form factor

@@ -1,0 +1,11 @@
+* REI-CS10 idealized DC transfer model, not vendor macromodel
+Vbus vin 0 24
+Rsh vin load 0.005
+Iload load 0 DC 0
+Vcc vcc 0 3.3
+Bamp out 0 V = V(vcc)/2 + 20*V(vin,load)
+Rfilter out adc 1k
+Cfilter adc 0 100n
+.dc Iload -10 10 1
+.print dc V(adc)
+.end
